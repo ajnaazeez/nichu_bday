@@ -33,3 +33,5 @@ dist-ssr/
 scratch/
 *.bak
 birthday-song.mp3.mp3
+
+.vercel
