@@ -12,10 +12,10 @@ export default function Navbar({ isMusicOn, onToggleMusic, onScrollToProposal })
           </span>
           <div>
             <h1 className="font-serif font-bold text-base sm:text-lg text-romantic-ink leading-none">
-              7 Years of Us
+              Happy Birthday My Love
             </h1>
             <p className="font-hand text-xs text-romantic-gold">
-              Forever To Go ♡
+              7 Years & Forever To Go ♡
             </p>
           </div>
         </div>
