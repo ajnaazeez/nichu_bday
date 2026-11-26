@@ -3,14 +3,14 @@ import confetti from 'canvas-confetti';
 import { Heart, Sparkles, Smile, ArrowDown } from 'lucide-react';
 
 const FUNNY_MESSAGES = [
-  "Are you sure, Nichu? 🥺",
+  "Are you sure, Hadhila? 🥺",
   "Think again, my love! 🙈",
   "Wrong answer, try again! 😂",
   "You know there's only one correct answer! ❤️",
   "Come on, choose YES! 🥹",
   "There is literally no escape from my love! 💕",
   "Nice try, but you're stuck with me forever! 🥰",
-  "Resistance is futile, Nichu! Click YES! ❤️"
+  "Resistance is futile, Hadhila! Click YES! ❤️"
 ];
 
 export default function ProposalSection({ onYesAccepted, isAccepted }) {

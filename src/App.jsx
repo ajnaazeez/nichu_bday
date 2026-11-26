@@ -102,7 +102,7 @@ export default function App() {
           <footer className="py-8 text-center text-xs font-serif text-romantic-ink/60 border-t border-blush-200/40">
             <p>7 Years Down, Forever To Go… ❤️</p>
             <p className="font-hand text-sm text-blush-600 mt-1">
-              Created with infinite love for Nichu on his special day ♡
+              Created with infinite love for Hadhila on her special day ♡
             </p>
           </footer>
         </div>

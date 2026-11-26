@@ -13,11 +13,11 @@ export default function BirthdayCard({ onReplay, onPhotoClick }) {
           {/* Stamp / Badge */}
           <div className="inline-flex items-center gap-1.5 px-4 py-1 rounded-full bg-blush-100 text-blush-700 text-xs font-sans font-bold tracking-widest uppercase mb-6">
             <Gift className="w-3.5 h-3.5" />
-            <span>A Love Letter For My Husband</span>
+            <span>A Love Letter For Hadhila</span>
           </div>
 
           <h2 className="font-script text-4xl sm:text-5xl md:text-6xl text-romantic-rose mb-4 leading-tight">
-            Happy Birthday, Nichu! ❤️
+            Happy Birthday, Hadhila! ❤️
           </h2>
 
           <p className="font-serif italic text-xl sm:text-2xl text-romantic-ink/90 font-medium mb-6">

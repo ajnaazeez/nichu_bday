@@ -99,7 +99,7 @@ export default function StorySection() {
                 {card.highlight && (
                   <div className="mt-4 pt-3 border-t border-blush-200/60 flex items-center gap-1.5 text-xs font-hand text-romantic-rose">
                     <Sparkles className="w-3.5 h-3.5" />
-                    <span>My heart belongs to you, Nichu ❤️</span>
+                    <span>My heart belongs to you, Hadhila ❤️</span>
                   </div>
                 )}
               </div>

@@ -45,7 +45,7 @@ export default function OpeningScreen({ onOpen, isGone }) {
         </button>
 
         <div className="mt-8 text-xs font-hand text-blush-600 tracking-wider">
-          Made with love, just for Nichu ♡
+          Made with love, just for Hadhila ♡
         </div>
       </div>
     </div>
